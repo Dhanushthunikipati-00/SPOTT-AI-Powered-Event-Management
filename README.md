@@ -93,7 +93,7 @@ This project was built to explore full-stack development using modern tools like
 
 ## Author
 
-Naresh Bondla
+Dhanush Thunikipati
 
 ---
 
